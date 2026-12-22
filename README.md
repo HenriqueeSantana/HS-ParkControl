@@ -1,6 +1,12 @@
-# HS ParkControl
+<p align="center">
+  <img src="docs/logo.png" alt="HS ParkControl" width="160" />
+</p>
 
-Sistema desktop de controle de estacionamento desenvolvido em **C# (.NET 11)** com **Windows Forms** e **SQLite**.
+<h1 align="center">HS ParkControl</h1>
+
+<p align="center">
+  Sistema desktop de controle de estacionamento desenvolvido em <strong>C# (.NET 11)</strong> com <strong>Windows Forms</strong> e <strong>SQLite</strong>.
+</p>
 
 ## Funcionalidades
 
@@ -18,8 +24,8 @@ Sistema desktop de controle de estacionamento desenvolvido em **C# (.NET 11)** c
 
 **Pelo executável (Windows 10 ou 11, 64 bits)**
 
-1. Baixe o arquivo `.zip` mais recente na página de **Releases**.
-2. Extraia a pasta e abra o `HS ParkControl.exe`. Não é preciso instalar o .NET.
+1. Baixe o arquivo `.exe` mais recente na página de **Releases**.
+2. Execute o instalador `HS-ParkControl-Setup-1.0.0.exe`. Não é preciso instalar o .NET.
 3. No primeiro acesso, crie sua conta (usuário e senha).
 
 Como o programa não tem assinatura digital, o Windows pode mostrar o aviso do SmartScreen. Clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.
