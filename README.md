@@ -4,9 +4,9 @@ Sistema desktop de controle de estacionamento desenvolvido em **C# (.NET 11)** c
 
 ## Funcionalidades
 
-- **Login e contas isoladas:** cadastro e autenticação com hash PBKDF2-SHA256 (`usuarios.db`). Cada conta possui um banco de dados SQLite exclusivo (`garagem_<id>.db`) salvo em `%LocalAppData%\HS ParkControl\`.
+- **Login e contas isoladas:** cadastro e autenticação com hash PBKDF2-SHA256. Cada conta possui seu próprio banco de dados SQLite exclusivo.
 - **Visão Geral (Dashboard):** indicadores de vagas livres, veículos no pátio, saídas do dia e caixa do dia, com busca em tempo real e saída rápida.
-- **Entradas e Saídas:** registro de veículos (Carro, Moto, Caminhonete) com cálculo automático de tarifa e tolerância configurável.
+- **Entradas e Saídas:** registro de veículos (Carro, Moto e Caminhonete) com cálculo automático de tarifa e tolerância configurável.
 - **Mapa de Vagas:** grade interativa diferenciando vagas livres, ocupadas por avulsos e reservadas por mensalistas.
 - **Mensalistas:** cadastro completo com vaga fixa reservada, **edição**, renovação (`+30d`), exclusão e isenção automática (`R$ 0,00`) na saída quando em dia.
 - **Histórico e Comprovantes:** busca em tempo real, reemissão de recibo, **impressão direta** e exportação em `.txt`.
@@ -14,18 +14,32 @@ Sistema desktop de controle de estacionamento desenvolvido em **C# (.NET 11)** c
 - **Configurações e Backup:** ajuste de capacidade/tarifas e **backup/restauração** do banco `.db` da conta com validação automática.
 - **Trocar Conta:** botão para voltar à tela de login sem fechar o aplicativo.
 
-## Tecnologias
+## Como usar
 
-- C# / `.NET 11` (`net11.0-windows`)
-- Windows Forms
-- `Microsoft.Data.Sqlite` (SQLite)
+**Pelo executável (Windows 10 ou 11, 64 bits)**
 
-## Como executar no Visual Studio
+1. Baixe o arquivo `.zip` mais recente na página de **Releases**.
+2. Extraia a pasta e abra o `HS ParkControl.exe`. Não é preciso instalar o .NET.
+3. No primeiro acesso, crie sua conta (usuário e senha).
 
-1. Abra `HS ParkControl.slnx` no Visual Studio.
-2. Aguarde a restauração do pacote `Microsoft.Data.Sqlite`.
-3. Pressione **F5** para compilar e executar.
+Como o programa não tem assinatura digital, o Windows pode mostrar o aviso do SmartScreen. Clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.
 
-## Como gerar o executável (`.exe`)
+**Pelo código-fonte**
 
-Execute o arquivo **`gerar_executavel.bat`** (dois cliques). Ele gera a versão pronta para teste na pasta `publish\`.
+1. Instale o Visual Studio com a carga de trabalho de desenvolvimento para desktop com .NET e o SDK do .NET 11.
+2. Abra o arquivo `.slnx` e execute o projeto (**F5**).
+
+Os dados ficam na pasta `%LocalAppData%\HS ParkControl`, no próprio computador do usuário. Não existe usuário nem senha padrão: cada conta é criada por você e possui um banco de dados isolado.
+
+## Próximos passos
+
+- Uso em várias máquinas com banco de dados compartilhado
+- Envio de comprovante pelo WhatsApp
+- Relatório mensal consolidado com gráficos
+- Controle de acesso por perfil (administrador e operador)
+
+## Autor
+
+**Henrique Santana**
+
+- GitHub: `@HenriqueeSantana`

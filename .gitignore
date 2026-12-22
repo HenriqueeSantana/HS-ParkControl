@@ -3,6 +3,7 @@ bin/
 obj/
 .vs/
 publish/
+installer/
 *.user
 *.suo
 *.userosscache
