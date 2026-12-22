@@ -1,0 +1,27 @@
+# Build e temporários do Visual Studio / .NET
+bin/
+obj/
+.vs/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+
+# Bancos de dados locais (não enviar dados pessoais ao GitHub)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs e backups
+*.log
+*.bak
+Backup_*.db
+
+# Arquivos gerados pelo Windows
+Thumbs.db
+Desktop.ini
